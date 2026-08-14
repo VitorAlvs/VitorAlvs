@@ -1,7 +1,7 @@
 <table>
 <tr>
 <td width="350">
-<img src="https://avatars.githubusercontent.com/u/140274816?v=4" width="350" alt="Foto de João Vítor Santos">
+<img src="sigma.jpg" width="350" alt="Sigma Overwatch">
 </td>
 <td valign="top">
 <h1>João Vítor Santos</h1>
