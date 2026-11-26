@@ -4,7 +4,7 @@
 <img src="Sigma_concept.png" alt="Sigma Overwatch">
 </td>
 <td valign="top">
-<h1>João Vítor Santos</h1>
+<h1>Vítor Alves</h1>
 <p>Profissional em desenvolvimento na área de dados, focado em Engenharia de Dados, processos ETL e Business Intelligence. Atualmente, atuo no suporte a soluções na Br-iT Software, desenvolvendo automações com Python e construindo dashboards interativos em Power BI para apoiar a tomada de decisão gerencial. Academicamente, sou aluno pesquisador na Faculdade Impacta, onde aplico técnicas de Ciência de Dados para previsão de resultados na Fórmula 1.</p>
 <h2>Áreas de Interesse</h2>
 <ul>
@@ -27,8 +27,8 @@
 </ul>
 <h2>Contato</h2>
 <ul>
-<li>LinkedIn: <a href="https://www.linkedin.com/in/joaovtsantos/">in/joaovtsantos</a></li>
-<li>Email: <a href="mailto:jovsantos05@outlook.com">jovsantos05@outlook.com</a></li>
+<li>LinkedIn: <a href="https://www.linkedin.com/in/vitoralvs/">in/joaovtsantos</a></li>
+<li>Email: <a href="mailto:vitoralvs05@gmail.com">vitoralvs05@gmail.com</a></li>
 </ul>
 </td>
 </tr>
